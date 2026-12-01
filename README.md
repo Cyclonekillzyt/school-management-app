@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icon.png" alt="School Management App logo" width="120">
+<img src="assets/icon.png" alt="School Management App logo" width="125">
 
 # 🏫 School Management App
 
